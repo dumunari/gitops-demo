@@ -21,7 +21,7 @@ spec:
     spec:
       project: default
       source:
-        repoURL: https://github.com/SEU-USER/gitops-demo.git
+        repoURL: https://github.com/dumunari/gitops-demo.git
         targetRevision: HEAD
         path: overlays/{{env}}
       destination:
